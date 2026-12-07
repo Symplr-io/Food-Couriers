@@ -1,0 +1,16 @@
+{
+  "build": {
+    "dev": {
+      "developmentClient": false,
+      "distribution": "internal",
+      "channel": "dev",
+      "env": {
+        "APP_VARIANT": "dev",
+        "EXPO_PUBLIC_SUPABASE_ANON_KEY": "",
+        "EXPO_PUBLIC_SUPABASE_DB_SCHEMA": "",
+        "EXPO_PUBLIC_SUPABASE_PREFER": "resolution=merge-duplicates",
+        "EXPO_PUBLIC_SUPABASE_URL": ""
+      }
+    }
+  }
+}
